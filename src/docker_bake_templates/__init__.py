@@ -1,3 +1,3 @@
 """Package Docker_Bake_Templates."""
 
-__version__ = "0.9.3"
+__version__ = "0.9.4"
